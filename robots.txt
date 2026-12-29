@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /truoc-va-sau/
+
+Sitemap: https://whenlambovova.github.io/seo-demo/sitemap.xml
